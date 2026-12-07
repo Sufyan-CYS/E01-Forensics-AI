@@ -1,0 +1,12 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+cases/
+test_data/
+*.E01
+*.e01
+*.Ex01
+*.raw
+*.dd
+*.tsbuildinfo
